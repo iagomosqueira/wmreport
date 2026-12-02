@@ -5,6 +5,7 @@ author:
   - name: Author name (WMR)
 date: today
 format: wmreport-docx
+# cover_image: "cover.png"  # optional digital cover page; path relative to this file
 abstract: "Short summary, shown on the Summary page."
 keywords: [keyword1, keyword2]
 report_number: "C000/26"
@@ -44,3 +45,7 @@ plot(1:10)
 Equations use plain TeX, for example $\mathrm{SSB}_{y}$ for spawning biomass.
 
 Render with `wmrkdown::wmr_render("<name>.qmd")`.
+
+# Annex 1 Supporting information
+
+Level-1 headings starting with `Annex` are placed after the Justification, each on a new page.

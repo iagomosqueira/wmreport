@@ -16,7 +16,10 @@ This will install the extension and create an example qmd file that you can use 
 
 ## Format Options
 
-*TODO*: If your format has options that can be set via document metadata, describe them.
+Set these in the document YAML. Empty fields are not printed on the cover, colophon or justification.
+
+- `cover_image`: path to an image, shown at the top of a digital cover page before the title page (16.5 cm wide).
+- `# Annex ...` headings: level-1 sections starting with `Annex` are placed after the Justification, each on a new page, unnumbered.
 
 ## Example
 
