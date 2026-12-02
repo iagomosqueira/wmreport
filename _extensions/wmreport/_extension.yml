@@ -1,0 +1,12 @@
+title: WMR report (docx)
+author: Iago Mosqueira
+version: 1.0.0
+quarto-required: ">=1.4.0"
+contributes:
+  formats:
+    docx:
+      # Word styles and cover template used by WMR reports
+      reference-doc: wmreport.docx
+      number-sections: false
+      filters:
+        - wmr.lua
